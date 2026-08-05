@@ -1,4 +1,5 @@
-from PySide6.QtWidgets import QTabWidget, QTextEdit
+from PySide6.QtWidgets import QTabWidget
+from frontend.editor.code_editor import CodeEditor
 from PySide6.QtGui import QFont
 
 
@@ -19,7 +20,7 @@ class EditorTabs(QTabWidget):
             self.setCurrentWidget(self.open_editors[path])
             return self.open_editors[path]
 
-        editor = QTextEdit()
+        editor = CodeEditor()
 
         editor.setFont(QFont("Consolas", 12))
         editor.setPlainText(text)
