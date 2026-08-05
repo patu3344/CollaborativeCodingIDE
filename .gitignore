@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual Environment
+venv/
+.venv/
+
+# VS Code
+.vscode/
+
+# PySide
+*.qmlc
+*.jsc
+
+# OS Files
+Thumbs.db
+.DS_Store
+
+# Logs
+*.log
