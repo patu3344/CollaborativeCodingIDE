@@ -1,6 +1,4 @@
 from PySide6.QtWidgets import QWidget
-from PySide6.QtGui import QPainter, QColor
-from PySide6.QtCore import Qt
 
 
 class LineNumberArea(QWidget):
